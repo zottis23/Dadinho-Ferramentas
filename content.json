@@ -1,0 +1,22 @@
+{
+  "brand": {
+    "name": "Dadinho Ferramentas",
+    "logoUrl": "media/logo.png"
+  },
+  "theme": {
+    "primary": "#2563EB",
+    "bg": "#0A0F1F"
+  },
+  "contact": {
+    "whatsapp": "55991010000",
+    "email": "contato@dadinho.com"
+  },
+  "hero": {
+    "title": "+5.000 ferramentas para tornearia mecânica",
+    "subtitle": "Encontre pastilhas, suportes, fixação, metrologia e muito mais. Catálogo digital com busca e filtros. Atendimento especializado pelo WhatsApp.",
+    "imageUrl": "media/hero.jpg"
+  },
+  "catalog": {
+    "csvUrl": "https://docs.google.com/spreadsheets/d/1lljLbLK6SM7hwWLbF9lervPVDCCy1NZnpfEzRWqkLtc/export?format=csv"
+  }
+}
